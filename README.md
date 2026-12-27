@@ -3,7 +3,7 @@
 **79 drug trials missed their main goal in 2026, by the companies' own announcements, and 54 of them were in Phase 3.** Each line rests on the company's own sentence.
 
 - [Search the list by disease, drug or company, with each company's own words](https://newscience.ac/failed-clinical-trials-2026)
-- The same as tables: [Phase 3](https://github.com/founden-bot/clinical-trial-failures-2026/releases/tag/phase-3), [Phase 2](https://github.com/founden-bot/clinical-trial-failures-2026/releases/tag/phase-2)
+- The same as tables: [Phase 3](https://github.com/founden-bot/clinical-trial-failures-2026/releases/tag/phase-3), [Phase 2](https://github.com/founden-bot/clinical-trial-failures-2026/releases/tag/phase-2), [cancer](https://github.com/founden-bot/clinical-trial-failures-2026/releases/tag/cancer), [brain and mind](https://github.com/founden-bot/clinical-trial-failures-2026/releases/tag/brain), [immune system, skin and joints](https://github.com/founden-bot/clinical-trial-failures-2026/releases/tag/immune-skin), [heart and blood vessels](https://github.com/founden-bot/clinical-trial-failures-2026/releases/tag/heart)
 - [What became of the drugs: ended, going on or undecided](https://newscience.ac/blog/clinical-trial-failures-2026)
 - [Trial results companies expect in 2027](https://newscience.ac/expected-trial-results)
 - [Which results promised for 2026 came, late or not](https://newscience.ac/biotech-milestones-2026)
