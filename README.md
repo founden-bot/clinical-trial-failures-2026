@@ -9,6 +9,7 @@
 - [Which results promised for 2026 came, late or not](https://newscience.ac/biotech-milestones-2026)
 - [Drugs the FDA refused, and why](https://newscience.ac/complete-response-letters)
 - [CSV of the newest 25](clinical-trial-failures-2026-newest.csv). The file of all is on [the page of the list](https://newscience.ac/failed-clinical-trials-2026)
+- [Researcher Pro](https://newscience.ac/pricing): every list whole as a file, and an email the same day an FDA or trial date moves. Free for 21 days without a card, then $49 a month
 
 As of December 27, 2026. A trial is here when its company says it missed its main goal, or one of two, and first said so in 2026. A trial that reached its main goal and missed a smaller one is not here, and neither is one stopped before it could answer. The list is not complete: private companies tell the public less.
 
