@@ -1,6 +1,6 @@
 # Clinical trial failures of 2026: which drugs missed their main goal, and what next
 
-**84 drug trials missed their main goal in 2026, by the companies' own announcements, and 59 of them were in Phase 3.** Each line rests on the company's own sentence.
+**85 drug trials missed their main goal in 2026, by the companies' own announcements, and 59 of them were in Phase 3.** Each line rests on the company's own sentence.
 
 - [Search the list by disease, drug or company, with each company's own words](https://newscience.ac/failed-clinical-trials-2026)
 - The same as tables: [Phase 3](https://github.com/founden-bot/clinical-trial-failures-2026/releases/tag/phase-3), [Phase 2](https://github.com/founden-bot/clinical-trial-failures-2026/releases/tag/phase-2), [cancer](https://github.com/founden-bot/clinical-trial-failures-2026/releases/tag/cancer), [brain and mind](https://github.com/founden-bot/clinical-trial-failures-2026/releases/tag/brain), [immune system, skin and joints](https://github.com/founden-bot/clinical-trial-failures-2026/releases/tag/immune-skin), [heart and blood vessels](https://github.com/founden-bot/clinical-trial-failures-2026/releases/tag/heart)
@@ -11,7 +11,7 @@
 - [CSV of the newest 25](clinical-trial-failures-2026-newest.csv). The file of all is on [the page of the list](https://newscience.ac/failed-clinical-trials-2026)
 - [Researcher Pro](https://newscience.ac/pricing): every list whole as a file, and an email the same day an FDA or trial date moves. Free for 21 days without a card, then $49 a month
 
-As of December 28, 2026. A trial is here when its company says it missed its main goal, or one of two, and first said so in 2026. A trial that reached its main goal and missed a smaller one is not here, and neither is one stopped before it could answer. The list is not complete: private companies tell the public less.
+As of December 30, 2026. A trial is here when its company says it missed its main goal, or one of two, and first said so in 2026. A trial that reached its main goal and missed a smaller one is not here, and neither is one stopped before it could answer. The list is not complete: private companies tell the public less.
 
 ## Phase 3: 59 trials
 
@@ -75,8 +75,9 @@ As of December 28, 2026. A trial is here when its company says it missed its mai
 - **rifaximin SSD**, for preventing confusion from liver disease (hepatic encephalopathy). Bausch Health (BHC), RED-C, trial 2 of 2, January 23, 2026. What next: Studies the full data for other uses. [Source](https://www.sec.gov/Archives/edgar/data/885590/000088559026000008/ex991red-cresultspressrele.htm)
 - **rifaximin SSD**, for preventing confusion from liver disease (hepatic encephalopathy). Bausch Health (BHC), RED-C, trial 1 of 2, January 23, 2026. What next: Studies the full data for other uses. [Source](https://www.sec.gov/Archives/edgar/data/885590/000088559026000008/ex991red-cresultspressrele.htm)
 
-## Phase 2 and other studies: 25 trials
+## Phase 2 and other studies: 26 trials
 
+- **ibudilast (MN-166)**, for amyotrophic lateral sclerosis (ALS). MediciNova (MNOV), COMBAT-ALS, December 23, 2026. What next: Continues the open-label extension through the first half of 2027 and plans subgroup and biomarker analyses. [Source](https://www.biospace.com/press-releases/medicinova-announces-topline-results-from-the-combat-als-phase-2b-3-clinical-trial-of-mn-166-ibudilast-in-amyotrophic-lateral-sclerosis-primary-endpoint-not-met-in-the-overall-studied-als-population)
 - **obexelimab**, for lupus (systemic lupus erythematosus). Zenas BioPharma (ZBIO), SunStone, November 30, 2026. What next: Shows full results at a congress. Further analysis decides whether lupus goes on. [Source](https://www.sec.gov/Archives/edgar/data/1953926/000110465926132606/tm2630810d1_ex99-1.htm)
 - **bosakitug**, for eczema (atopic dermatitis). Aclaris Therapeutics (ACRS), ADMIRATION, November 16, 2026. What next: Puts its money into its other drugs. [Source](https://www.sec.gov/Archives/edgar/data/1557746/000110465926127478/acrs-ex99d1.htm)
 - **tibulizumab**, for painful skin abscesses (hidradenitis suppurativa). Zura Bio (ZURA), TibuSHIELD, November 9, 2026. What next: Stops it in this skin disease and goes on in systemic sclerosis. [Source](https://www.sec.gov/Archives/edgar/data/1855644/000110465926124149/tm2629310d1_ex99-1.htm)
