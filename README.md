@@ -1,6 +1,6 @@
 # Clinical trial failures of 2026: which drugs missed their main goal, and what next
 
-**85 drug trials missed their main goal in 2026, by the companies' own announcements, and 59 of them were in Phase 3.** Each line rests on the company's own sentence.
+**86 drug trials missed their main goal in 2026, by the companies' own announcements, and 60 of them were in Phase 3.** Each line rests on the company's own sentence.
 
 - [Search the list by disease, drug or company, with each company's own words](https://newscience.ac/failed-clinical-trials-2026)
 - The same as tables: [Phase 3](https://github.com/founden-bot/clinical-trial-failures-2026/releases/tag/phase-3), [Phase 2](https://github.com/founden-bot/clinical-trial-failures-2026/releases/tag/phase-2), [cancer](https://github.com/founden-bot/clinical-trial-failures-2026/releases/tag/cancer), [brain and mind](https://github.com/founden-bot/clinical-trial-failures-2026/releases/tag/brain), [immune system, skin and joints](https://github.com/founden-bot/clinical-trial-failures-2026/releases/tag/immune-skin), [heart and blood vessels](https://github.com/founden-bot/clinical-trial-failures-2026/releases/tag/heart)
@@ -11,10 +11,11 @@
 - [CSV of the newest 25](clinical-trial-failures-2026-newest.csv). The file of all is on [the page of the list](https://newscience.ac/failed-clinical-trials-2026)
 - [Researcher Pro](https://newscience.ac/pricing): every list whole as a file, and an email the same day an FDA or trial date moves. Free for 21 days without a card, then $49 a month
 
-As of December 30, 2026. A trial is here when its company says it missed its main goal, or one of two, and first said so in 2026. A trial that reached its main goal and missed a smaller one is not here, and neither is one stopped before it could answer. The list is not complete: private companies tell the public less.
+As of January 1, 2027. A trial is here when its company says it missed its main goal, or one of two, and first said so in 2026. A trial that reached its main goal and missed a smaller one is not here, and neither is one stopped before it could answer. The list is not complete: private companies tell the public less.
 
-## Phase 3: 59 trials
+## Phase 3: 60 trials
 
+- **licaminlimab**, for dry eye disease. Oculis (OCS), PREDICT-1, December 31, 2026. What next: Focuses resources on Privosegtor in neuro-ophthalmology and neurology. [Source](https://www.sec.gov/Archives/edgar/data/1953530/000119312526516440/ocs-ex99_1.htm)
 - **ianalumab**, for low blood platelets (immune thrombocytopenia), first treatment. Novartis (NVS), VAYHIT1, December 21, 2026. What next: Studies the data with those of its other trials and talks with health authorities. The FDA had approved it six days earlier for another disease, severe Sjögren's, as Khondaya. [Source](https://www.sec.gov/Archives/edgar/data/1114448/000117184326008183/f6k_122126.htm)
 - **Opzelura (ruxolitinib cream)**, for painful skin abscesses (hidradenitis suppurativa). Incyte (INCY), TRuE-HS2, December 21, 2026. What next: Studies the data and talks with regulators. Its sister trial, TRuE-HS1, reached its main goal. [Source](https://finviz.com/news/435766/incyte-reports-topline-results-from-phase-3-true-hs-program-evaluating-ruxolitinib-cream-opzelura-in-patients-with-hidradenitis-suppurativa)
 - **milvexian**, for preventing a second stroke. Bristol Myers Squibb and Johnson & Johnson (BMY), LIBREXIA Stroke, December 14, 2026. What next: Goes on with the trial in atrial fibrillation, with results expected in the first quarter of 2027. [Source](https://www.biospace.com/press-releases/update-on-phase-3-librexia-stroke-trial)
